@@ -1,0 +1,85 @@
+site_name: KimsCode Docs
+site_description: Documentation for KimsCode Studio's Unreal Engine plugins.
+copyright: Copyright kims ferdy 2026
+
+theme:
+  name: material
+  logo: assets/brand/kmark.svg
+  favicon: assets/brand/favicon.png
+  font:
+    text: Inter
+    code: JetBrains Mono
+  palette:
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-4
+        name: Light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-7
+        name: Dark mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+    - search.highlight
+    - content.code.copy
+    - toc.follow
+
+extra_css:
+  - stylesheets/brand.css
+
+extra:
+  generator: false
+  social:
+    - icon: fontawesome/brands/youtube
+      link: https://www.youtube.com/@kimscode
+      name: YouTube
+    - icon: fontawesome/brands/x-twitter
+      link: https://x.com/KimsCode_Studio
+      name: X
+    - icon: fontawesome/brands/artstation
+      link: https://www.artstation.com/kimscode_studio
+      name: ArtStation
+    - icon: fontawesome/brands/instagram
+      link: https://www.instagram.com/kimscode_studio/
+      name: Instagram
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+nav:
+  - Home: index.md
+  - Mobile Controls:
+      - mobile-controls/index.md
+      - Getting started: mobile-controls/01-getting-started.md
+      - Joystick: mobile-controls/02-joystick.md
+      - Touch Button: mobile-controls/03-touch-button.md
+      - Look Drag Zone: mobile-controls/04-look-drag-zone.md
+      - Combo Controller: mobile-controls/05-combo-controller.md
+      - Prompt Button: mobile-controls/06-prompt-button.md
+      - Context Action Button: mobile-controls/07-context-action-button.md
+      - Cinematic Mode: mobile-controls/08-cinematic-mode.md
+      - Haptics: mobile-controls/09-haptics.md
+      - Layout editor: mobile-controls/10-layout-editor.md
+      - Touch visualizer: mobile-controls/11-touch-visualizer.md
+      - FAQ: mobile-controls/faq.md
+      - Demo project: mobile-controls/demo-project.md
+      - Changelog: mobile-controls/changelog.md
