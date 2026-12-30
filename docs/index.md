@@ -18,8 +18,14 @@ Setup guides, every feature, short videos and FAQs for KimsCode Studio's Unreal 
 
     Touch joystick, buttons, look-drag, combos, quick-time prompts, context actions, cinematic mode and haptics, as real UMG widgets.
 
+-   :material-motion-play-outline:{ .lg } **[QuickTween](quicktween/index.md)**
+
+    ---
+
+    One Blueprint node, one animation: widgets, actors, components, materials and values, with 30 eases and a walkable demo museum.
+
 </div>
 
-More plugins are on their way here: Mobile Terrain, UMG ToolKit, QuickTween, MakeLOD and the rest of the store.
+More plugins are on their way here: Mobile Terrain, UMG ToolKit, MakeLOD and the rest of the store.
 
 [All plugins on Fab](https://www.fab.com/sellers/KimsCode%20Studio){ .md-button .md-button--primary }

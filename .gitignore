@@ -2,3 +2,4 @@ site/
 __pycache__/
 tools/client_secret*.json
 tools/.youtube_token.json
+tools/quicktween/api.json

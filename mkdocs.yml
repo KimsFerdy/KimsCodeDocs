@@ -83,3 +83,38 @@ nav:
       - FAQ: mobile-controls/faq.md
       - Demo project: mobile-controls/demo-project.md
       - Changelog: mobile-controls/changelog.md
+  - QuickTween:
+      - quicktween/index.md
+      - "Getting Started":
+          - "Installation": quicktween/getting-started/installation.md
+          - "Your First Tween": quicktween/getting-started/first-tween.md
+          - "Core Concepts": quicktween/getting-started/core-concepts.md
+          - "Easing": quicktween/easing.md
+          - "Demo: the Tween Museum": quicktween/demo-project.md
+      - "Nodes":
+          - "Values": quicktween/nodes/values.md
+          - "Wave, Random & Flicker": quicktween/nodes/wave-random-flicker.md
+          - "Actors": quicktween/nodes/actors.md
+          - "Components": quicktween/nodes/components.md
+          - "Widgets": quicktween/nodes/widgets.md
+          - "Paths": quicktween/nodes/paths.md
+          - "Effects": quicktween/nodes/effects.md
+          - "Text & Card Effects": quicktween/nodes/ui-effects.md
+          - "Materials": quicktween/nodes/materials.md
+          - "Control": quicktween/nodes/control.md
+      - "Recipes":
+          - "Button Hover & Click": quicktween/recipes/button-hover.md
+          - "Menu Slide-In": quicktween/recipes/menu-slide-in.md
+          - "Hit Feedback": quicktween/recipes/hit-feedback.md
+          - "Score Counter": quicktween/recipes/score-counter.md
+          - "Flickering Light": quicktween/recipes/flickering-light.md
+          - "With UMGToolkit": quicktween/recipes/umgtoolkit-notifications.md
+      - "C++ & Settings":
+          - "C++ API": quicktween/cpp/cpp-api.md
+          - "Settings & Debug": quicktween/cpp/settings-and-debug.md
+      - "Reference":
+          - "All Nodes": quicktween/reference/all-nodes.md
+      - "Help":
+          - "FAQ": quicktween/help/faq.md
+          - "Troubleshooting": quicktween/help/troubleshooting.md
+          - "Changelog": quicktween/help/changelog.md
