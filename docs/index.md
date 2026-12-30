@@ -24,6 +24,12 @@ Setup guides, every feature, short videos and FAQs for KimsCode Studio's Unreal 
 
     One Blueprint node, one animation: widgets, actors, components, materials and values, with 30 eases and a walkable demo museum.
 
+-   :material-speedometer:{ .lg } **[PerformanceViewer](performance-viewer/index.md)**
+
+    ---
+
+    Live FPS, frame time, GPU, CPU and VRAM: a one-node on-screen readout, a UMG overlay that fills itself in, and 72 bindable stat nodes.
+
 </div>
 
 More plugins are on their way here: Mobile Terrain, UMG ToolKit, MakeLOD and the rest of the store.

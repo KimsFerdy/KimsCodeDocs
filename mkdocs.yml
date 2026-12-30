@@ -83,6 +83,33 @@ nav:
       - FAQ: mobile-controls/faq.md
       - Demo project: mobile-controls/demo-project.md
       - Changelog: mobile-controls/changelog.md
+  - PerformanceViewer:
+      - performance-viewer/index.md
+      - "Getting Started":
+          - "Installation": performance-viewer/getting-started/installation.md
+          - "Quick Start": performance-viewer/getting-started/quick-start.md
+          - "Core Concepts": performance-viewer/getting-started/core-concepts.md
+          - "Demo Project": performance-viewer/demo-project.md
+      - "Showing Stats":
+          - "On-Screen Readout": performance-viewer/panels/on-screen-readout.md
+          - "Perf Overlay Widget": performance-viewer/panels/stock-overlay.md
+          - "Bind Any Text": performance-viewer/panels/bind-to-any-text.md
+          - "On Stats Updated": performance-viewer/panels/on-stats-updated.md
+          - "Sparklines": performance-viewer/panels/sparklines.md
+      - "Recipes":
+          - "Graphics Settings Panel": performance-viewer/recipes/graphics-settings-panel.md
+          - "Toggle with a Key": performance-viewer/recipes/toggle-with-a-key.md
+          - "Low Memory Warning": performance-viewer/recipes/low-memory-warning.md
+      - "Reference":
+          - "Frame Data": performance-viewer/reference/frame-data.md
+          - "Blueprint Library": performance-viewer/reference/blueprint-library.md
+          - "Subsystem, HUD & Collector": performance-viewer/reference/subsystem-hud-collector.md
+      - "Help":
+          - "Platform Support": performance-viewer/advanced/platform-support.md
+          - "Shipping Builds": performance-viewer/advanced/shipping-builds.md
+          - "Troubleshooting": performance-viewer/advanced/troubleshooting.md
+          - "FAQ": performance-viewer/advanced/faq.md
+          - "Changelog": performance-viewer/changelog.md
   - QuickTween:
       - quicktween/index.md
       - "Getting Started":
